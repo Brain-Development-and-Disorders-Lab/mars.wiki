@@ -4,9 +4,9 @@ This wiki provides an in-depth guide to the features of MARS, as well as standar
 
 ## Contents
 
-- [Getting Started](Getting-Started.md)
-  - [Concepts](Concepts.md)
-- [Create](Create.md)
-- [Searching](Searching.md)
-- [Scanning](Scanning.md)
-- [Importing Data](Importing.md)
+- [Getting Started](Getting-Started)
+  - [Concepts](Concepts)
+- [Create](Create)
+- [Searching](Searching)
+- [Scanning](Scanning)
+- [Importing Data](Importing)
