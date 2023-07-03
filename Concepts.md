@@ -1,6 +1,6 @@
 # Concepts
 
-To get the most out of MARS, it is important to understand the underlying concepts that form the overall architecture of MARS and metadata stored using MARS.
+To get the most out of MARS, it is important to understand the underlying concepts that form the architecture of MARS and metadata stored using MARS.
 
 ## Entities 📦
 
@@ -19,15 +19,17 @@ Entities have the following metadata components:
 
 ## Attributes ⚙️
 
-Attributes are the primary method of expressing metadata associated with Entities. Attributes contain points of metadata known as Values. Values can be of the following types:
+Attributes are the primary method of expressing metadata associated with Entities. Attributes contain points of metadata known as Values. Values are named and can be of the following types:
 
 - `string`: A textual description of any length.
 - `number`: A numerical value.
 - `date`: A date or time.
 - `url`: A link to external or internal item.
 - `entity`: A "soft" relation to another Entity. This does not have the significance of an Origin or Product Entity in the overall system, but could be used to express a similar concept.
-- `select`:
+- `select`: A drop-down containing a set of user-defined options that can be selected.
 
 ## Collections 📚
 
-Collections are simply groups of Entities. Collections can be of one type of Entities, or a mixture of multiple types.
+Collections are simply groups of Entities. Collections can be of one type of Entities, or a mixture of multiple types. Collections can either be *Standard* collections, or *Project* collections.
+
+At this stage there is no significant delineation between a *Standard* or *Project* collection, other than a label that can separate these categories of Collection.
