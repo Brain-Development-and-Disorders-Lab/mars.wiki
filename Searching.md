@@ -8,4 +8,21 @@ MARS provides two locations to perform a basic text-based search of all metadata
 
 ## Advanced Query Search
 
-MARS implements a query builder to construct more advanced search queries targeting specific parameters alongside inclusion and exclusion criteria.
+MARS implements a query builder to construct more advanced search queries targeting specific parameters alongside inclusion and exclusion criteria. Currently, advanced query search only targets Entities.
+
+![Search Query](img/search_query.png)
+
+When building an advanced query, the following Entity fields can be indexed:
+
+* Name
+* Description
+* Collections
+* Origins
+* Products
+
+The following criteria can be used for Name and Description fields:
+
+* Contains: Does the string include the search value?
+* Does Not Contain: Does the string NOT include the search value?
+* Is: Does the string equal the search value?
+* Is Not Does the string NOT equal
