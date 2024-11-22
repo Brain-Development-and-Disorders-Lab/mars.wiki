@@ -1,1 +1,1 @@
-Please file an Issue or reach out if you have any questions!
+Please file an Issue or contact Henry Burgess if you have any questions or feedback.
