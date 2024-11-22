@@ -1,5 +1,3 @@
-# Importing Data
-
 MARS provides an interface to import data.
 
 ## Importing Backups

@@ -1,4 +1,4 @@
-# Creating Entities
+## Creating Entities
 
 **Name (Required)**: A name must be specified for each Entity. The names do not have to be unique, however unique names are strongly encouraged. There are no character restrictions for names.
 

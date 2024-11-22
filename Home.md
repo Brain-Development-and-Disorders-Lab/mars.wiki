@@ -1,5 +1,3 @@
-# Metadatify Documentation Home
-
 > [Metadatify](https://metadatify.com) is an open-source web-based platform to create, manage, and search scientific metadata.
 
 This documentation provides an in-depth guide to Metadatify's primary features, API usage, and self-hosting options.

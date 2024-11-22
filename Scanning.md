@@ -1,5 +1,3 @@
-# Scanning
-
 MARS provides functionality to interface with a barcode or QR code scanner. MARS also allows metadata to be exported in a CSV format to be imported into label-making software.
 
 ## Connecting a scanner

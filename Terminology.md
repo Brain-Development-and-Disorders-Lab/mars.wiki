@@ -1,5 +1,3 @@
-# Terminology
-
 Metadatify introduces a new nomenclature for describing the creation and management of scientific metadata. An understanding of this nomenclature will help with understanding how to most effectively use the platform.
 
 The three primary components of the Metadatify schema are:

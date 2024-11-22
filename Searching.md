@@ -1,5 +1,3 @@
-# Searching
-
 Two primary ways to search metadata stored in MARS.
 
 ## Text Search

@@ -1,5 +1,3 @@
-# Getting Started
-
 Please read this guide to get started with MARS.
 
 ## Concepts
