@@ -1,7 +1,11 @@
-## Using Metadatify to Create and Store Metadata
-
-Entities, Collections, and Attributes can be created from the "Create" portal, accessible via the button on the navigation menu.
+Accessible from the navigation menu, the "Create" portal provides a pathway to creating Entities, Projects, or Template Attributes from one location.
 
 ![Create Portal](img/create_portal.png)
 
-For each option, the required details are highlighted in red, and all optional fields are highlighted in green.
+For each item, the required and optional fields are specified. Further documentation can be found via the pages listed below.
+
+Creating Entities: [Documentation](Creating-Entities)
+
+Creating Projects: [Documentation](Creating-Projects)
+
+Creating Template Attributes: [Documentation](Creating-Templates)

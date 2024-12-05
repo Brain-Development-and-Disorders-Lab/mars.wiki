@@ -1,5 +1,3 @@
-## Creating Templates
-
 **Name (Required)**: A name must be specified for each Attribute. The names do not have to be unique, however unique names are strongly encouraged. There are no character restrictions for names.
 
 **Description (Required)**: A description of the Attribute.
