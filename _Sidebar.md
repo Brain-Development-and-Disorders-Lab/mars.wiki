@@ -1,5 +1,6 @@
 # Contents
 
+* [Home](Home)
 * [Getting Started](Getting-Started)
   * [Terminology](Terminology)
 * Workspaces (coming soon)
