@@ -1,8 +1,10 @@
-**Name (Required)**: A name must be specified for each Attribute. The names do not have to be unique, however unique names are strongly encouraged. There are no character restrictions for names.
+## Required Fields
 
-**Description (Required)**: A description of the Attribute.
+**Name:** A name must be specified for each Template Attribute. The names do not have to be unique, however unique names are strongly encouraged. There are no character restrictions for names.
 
-**Values (Required)**: A set of values assigned to the Attribute. Values must be named, however they are not required to have data associated with them. In some cases, it may be useful to have pre-filled data assigned to a value.
+**Description:** A description of the Template Attribute.
+
+**Values:** A set of values assigned to the Template Attribute. Values must be named, however they are not required to have data associated with them. In some cases, it may be useful to have pre-filled data assigned to a value.
 
 | Value  | Data Type                                      |
 | ------ | ---------------------------------------------- |

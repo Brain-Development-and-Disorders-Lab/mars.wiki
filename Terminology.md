@@ -34,6 +34,4 @@ Attributes are the primary method of expressing metadata associated with Entitie
 
 ## Projects
 
-Collections are simply groups of Entities. Collections can be of one type of Entities, or a mixture of multiple types. Collections can either be *Standard* collections, or *Project* collections.
-
-At this stage there is no significant delineation between a *Standard* or *Project* collection, other than a label that can separate these categories of Collection.
+Projects are simply groups of Entities. Projects can be of one type of Entities, or a mixture of multiple types. Projects can be shared with other collaborators.

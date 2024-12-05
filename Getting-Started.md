@@ -1,13 +1,13 @@
-Please read this guide to get started with MARS.
+As you get started with Metadatify, the following information will be helpful in order to understand how to best use the platform and what it is designed to do.
 
-## Concepts
+## Terminology
 
-Ensure you have read and are familiar with the general [concepts](Concepts.md) used by MARS. All language used in the documentation can be referenced from these concepts.
+Metadatify introduces terminology that is used to describe concepts across the entire platform. It is recommended you become familiar with this terminology, as it is also used throughout this documentation. You can read more about the terminology [here](Terminology).
 
-## What MARS is
+## What Metadatify is
 
-MARS stores metadata and references to experimental data. MARS indexes this data and provides an interface to organize, track, and search this metadata. MARS provides a mechanism to generate tracking resources such as physical labels or digital metadata files.
+Metadatify stores **metadata**, providing references to the location of raw data. Metadatify indexes this metadata and provides an interface to organize, track, and search it. Metadatify provides a mechanism to generate tracking resources such as physical labels or digital metadata files.
 
-## What MARS is **not**
+## What Metadatify is **not**
 
-MARS *never* stores raw or original data. MARS must *never* be a data storage platform. MARS is designed to be most effective for tracking data and managing metadata. If MARS were a data storage platform, it would simply be another tool in the already full toolbox of research tools used for storing all types of data.
+Metadatify should *never* store raw data, it does not function as a raw data storage platform. Metadatify is designed to be most effective for tracking data and managing metadata.

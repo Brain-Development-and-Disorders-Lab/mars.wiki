@@ -1,5 +1,7 @@
-**Name (Required)**: A name must be specified for each Collection. The names do not have to be unique, however unique names are strongly encouraged. There are no character restrictions for names.
+## Required Fields
 
-**Owner (Required)**: A Collection must be assigned an owner. This can be either the current user, or another user.
+**Name:** A name must be specified for each Project. The names do not have to be unique, however unique names are strongly encouraged. There are no character restrictions for names.
 
-**Description (Required)**: A description of the Collection.
+**Owner:** A Project must be assigned an owner. This can be either the current user, or another user.
+
+**Description:** A description of the Project.

@@ -9,3 +9,7 @@ Creating Entities: [Documentation](Creating-Entities)
 Creating Projects: [Documentation](Creating-Projects)
 
 Creating Template Attributes: [Documentation](Creating-Templates)
+
+Workspaces are managed separately to Entities, Projects, and Template Attributes. Workspaces are created and managed via the Switcher present at the top of the navigation menu. Further documentation can be found via the pages listed below.
+
+Creating Workspaces: [Documentation](Creating-Workspaces)
