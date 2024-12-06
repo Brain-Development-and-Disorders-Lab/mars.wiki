@@ -3,7 +3,7 @@
 There are two ways to being creating an Entity using the Metadatify platform UI:
 
 1. Use the Create Portal to begin creating a new Entity. Select "Create" under the "Workspace" section of the navigation bar, and click "Create" within the Entity card.
-2. Directly begin creating a new Entity via the "Entities" listing page. Select "Entities" under the "View" section of the navigation bar
+2. Directly begin creating a new Entity via the "Entities" listing page. Select "Entities" under the "View" section of the navigation bar.
 
 ## Required Fields
 
@@ -15,11 +15,16 @@ There are two ways to being creating an Entity using the Metadatify platform UI:
 
 ## Optional Fields
 
+Optional fields are not required to create an Entity, but it strongly encouraged to populate these fields when creating an Entity.
+
 **Description:** A description can be provided to give context to the name of the Entity. The description should not be a replacement for metadata which can be specified later on.
 
-<!-- To-Do: Update to describe "Relationships" -->
-**Origins:** An Origin Entity is an Entity that was used to create the current Entity. Relationally, this is the equivalent of a "parent". Origins can only be specified using Entities already existing in Metadatify. Multiple Origins can be assigned to one Entity.
+**Projects:** Entities can be added to existing Projects.
 
-**Products:** A Product Entity is an Entity that has been derived from the current Entity. Relationally, this is equivalent to a "child". Products can only be specified using Entities already existing in Metadatify. Multiple Products can be assigned to one Entity.
+**Relationships:** Relationships can be created between Entities. Relationships can be directional (e.g. parent-child) or general. Specify the target Entity, then specify the type of relationship between these Entities. When creating parent or child directional relationships, the relationship is read from left-to-right like so:
 
-**Attributes:** Attributes can be created and assigned to Entities. Either a template Attribute can be utilized, or a new Attribute can be created specifically for that Entity. Attributes are explained in detail in [Terminology](Terminology) and on this page under [Creating Attributes](Creating-Attributes).
+```text
+Created Entity is the parent / child of Target Entity
+```
+
+**Attributes:** Attributes can be created and assigned to Entities. A Template Attribute can be utilized or a new Attribute can be created for that Entity. Attributes are explained in detail as part of the Metadatify [Terminology](Terminology) and creating Template Attributes is discussed here: [Creating Templates](Creating-Templates).
