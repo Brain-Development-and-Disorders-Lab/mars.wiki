@@ -1,6 +1,6 @@
 > Entities form the foundation of metadata stored on the platform.
 
-There are two ways to being creating an Entity using the Metadatify platform UI:
+There are two ways to create an Entity using the Metadatify platform UI:
 
 1. Use the Create Portal to begin creating a new Entity. Select "Create" under the "Workspace" section of the navigation bar, and click "Create" within the Entity card.
 2. Directly begin creating a new Entity via the "Entities" listing page. Select "Entities" under the "View" section of the navigation bar.

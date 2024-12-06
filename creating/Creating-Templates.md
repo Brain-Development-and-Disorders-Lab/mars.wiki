@@ -1,3 +1,10 @@
+> Templates are used to create structured Attributes that can be reused across Entities.
+
+There are two ways to create a Template Attribute using the Metadatify platform UI:
+
+1. Use the Create Portal to begin creating a new Template. Select "Create" under the "Workspace" section of the navigation bar, and click "Create" within the Template card.
+2. Directly begin creating a new Template via the "Templates" listing page. Select "Templates" under the "View" section of the navigation bar.
+
 ## Required Fields
 
 **Name:** A name must be specified for each Template Attribute. The names do not have to be unique, however unique names are strongly encouraged. There are no character restrictions for names.
@@ -8,9 +15,9 @@
 
 | Value  | Data Type                                      |
 | ------ | ---------------------------------------------- |
-| Date   | Input a date and time                          |
-| Text   | Input a short length of text                   |
-| Number | Input an integer                               |
-| URL    | Any form of URL                                |
-| Entity | Select another Entity                          |
-| Select | Create a set of options for a drop-down select |
+| Date   | A date and timestamp                           |
+| Text   | A short string of text                         |
+| Number | A numeric value, floating point or integer     |
+| URL    | A URL to an external platform                  |
+| Entity | Another existing Entity                        |
+| Select | A drop-down menu with custom options           |

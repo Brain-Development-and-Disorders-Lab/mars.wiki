@@ -1,9 +1,107 @@
-MARS provides an interface to import data.
+> Metadatify provides the capability to import data using multiple file formats.
 
-## Importing Backups
+## Importing Data
 
-Backups can be imported directly into MARS using the standard JSON export format.
+Currently, two file types are supported: JSON and CSV files.
 
-## Importing Metadata
+### Importing JSON Data
 
-Currently, MARS does not support selective import of metadata.
+When importing JSON data, two file structures are supported: multi-Entity imports, or single-Entity imports.
+
+### Single-Entity Imports
+
+Single-Entity imports only contain data for a single Entity, and are structured as below:
+
+```json
+{
+  "_id": "eDDyDMjQ",
+  "archived": false,
+  "name": "Box 1",
+  "owner": "XXXX-1234-ABCD-0000",
+  "created": "2023-12-27T20:12:43.686Z",
+  "description": "This is a Box that fits inside another Box.",
+  "projects": ["pBwj_re8"],
+  "relationships": [
+    {
+      "target": {
+        "_id": "eqRN9NBH",
+        "name": "Box 1"
+      },
+      "source": {
+        "_id": "eDDyDMjQ",
+        "name": "Box 1 (JSON)"
+      },
+      "type": "child"
+    }
+  ],
+  "attributes": [
+    {
+      "_id": "a-eDDyDMjQ-SLaiM7",
+      "archived": false,
+      "name": "Example Attribute",
+      "description": "Attribute description",
+      "values": [
+        {
+          "_id": "v_text_18319",
+          "name": "Text Value",
+          "type": "text",
+          "data": "Example value"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}
+```
+
+There are multiple requirements and considerations when importing a Single-Entity file:
+
+* If the `_id` field is not specified or does not exist, it will be ignored and a new Entity will be **created**. If the `_id` field corresponds to an existing Entity, that Entity will be **updated**.
+* The `owner` field will be reset to the ORCiD of the user uploading the file.
+* If any identifier in the `project` array does not exist, that Project membership will be skipped.
+* Even if a target Entity within the `relationships` array does not exist, the relationship will still be created. The non-existent Entity will be displayed as disabled and inaccessible.
+* Ideally, all fields should be specified in the JSON file. Else, default values will be specified. The following fields are expected: `_id`, `archived`, `name`, `owner`, `description`, `projects`, `relationships`, `attributes`, `attachments`.
+
+A default Entity JSON file is shown below:
+
+```json
+{
+  "_id": "ENTITY_ID",
+  "archived": false,
+  "name": "Entity Name",
+  "owner": "XXXX-DEMO-1111-0000",
+  "created": "2000-01-01T00:00:00Z",
+  "description": "Entity Description",
+  "projects": ["PROJECT_ID"],
+  "relationships": [
+    {
+      "target": {
+        "_id": "TARGET_ENTITY_ID",
+        "name": "Target Entity Name"
+      },
+      "source": {
+        "_id": "ENTITY_ID",
+        "name": "Entity Name"
+      },
+      "type": "parent"
+    }
+  ],
+  "attributes": [
+    {
+      "_id": "a-ENTITY_ID-ATTRIBUTE_ID",
+      "archived": false,
+      "name": "Entity Attribute",
+      "description": "Entity Attribute description",
+      "values": [
+        {
+          "_id": "v_text_VALUE_ID",
+          "name": "Example Value",
+          "type": "text",
+          "data": "Example Value"
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}
+```
