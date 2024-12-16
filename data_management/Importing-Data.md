@@ -1,12 +1,10 @@
 > Metadatify provides the capability to import data using multiple file formats.
 
-## Importing Data
-
 Currently, two file types are supported: JSON and CSV files.
 
-### Importing JSON Data
+## Importing JSON Data
 
-When importing JSON data, two file structures are supported: multi-Entity imports, or single-Entity imports.
+When importing JSON data, two file structures are supported: single-Entity imports, or multi-Entity imports.
 
 ### Single-Entity Imports
 
@@ -105,3 +103,31 @@ A default Entity JSON file is shown below:
   "attachments": []
 }
 ```
+
+### Multi-Entity Imports
+
+Multi-Entity imports contain data for multiple Entities, and are structured as below:
+
+```json
+{
+  "entities": [
+    {
+      "_id": "ENTITY_ID",
+      // ... Entity data
+    },
+  ]
+}
+```
+
+These are essentially a collection of Entity objects, contained within a list under the `"entities"` key. Metadatify then treats each Entity contained within this list as if it is a single-Entity import, meaning it applies the same logic when deciding to create or update the Entity to each given Entity.
+
+## Importing CSV Data
+
+CSV files can only be used to **create** Entities and cannot be used to update them. There are two requirements when importing CSV files:
+
+1. The file contains a header row.
+2. The file contains at least 1 column, with at least one non-empty non-header row.
+
+Metadatify will extract the columns in the CSV file and present them to be assigned to specific Entity fields.
+
+For example, the `description` column in a CSV file could be assigned to populate the `Description` field within each Entity.

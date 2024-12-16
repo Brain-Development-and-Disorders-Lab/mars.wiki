@@ -1,9 +1,10 @@
 > Templates are used to create structured Attributes that can be reused across Entities.
 
-There are two ways to create a Template Attribute using the Metadatify platform UI:
+There are three ways to create a Template Attribute using the Metadatify platform UI:
 
 1. Use the Create Portal to begin creating a new Template. Select "Create" under the "Workspace" section of the navigation bar, and click "Create" within the Template card.
 2. Directly begin creating a new Template via the "Templates" listing page. Select "Templates" under the "View" section of the navigation bar.
+3. When editing an Entity and adding a new Attribute, the "Save as Template" button is shown below the Attribute input fields.
 
 ## Required Fields
 
