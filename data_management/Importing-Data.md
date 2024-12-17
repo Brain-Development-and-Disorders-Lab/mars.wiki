@@ -125,17 +125,29 @@ These are essentially a collection of Entity objects, contained within a list un
 
 #### Step 1
 
-Click the blue "Import" button located under the "Tools" heading on the navigation bar to open the import modal. Ensure "Entities" is selected as the "File contents". Browse or drag and drop a JSON file into the field, and click "Continue".
-
 ![Import JSON - Step 1](img/import_JSON_1.png)
 
+Click the blue "Import" button located under the "Tools" heading on the navigation bar to open the import modal. Ensure "Entities" is selected as the "File contents". Browse or drag and drop a JSON file into the field, and click "Continue".
+
 #### Step 2
+
+![Import JSON - Step 2](img/import_JSON_2.png)
 
 The *Name* and *Description* of each Entity is fixed and specified in the JSON file itself and cannot be updated through the import process. By default, the *Owner* is set to the user who is currently importing the JSON file.
 
 The *Project* drop-down menu presents a list of all Projects in the current Workspace. If a Project is selected, every Entity being imported will also be added to the selected Project.
 
-![Import JSON - Step 2](img/import_JSON_2.png)
+#### Step 3
+
+![Import JSON - Step 3](img/import_JSON_3.png)
+
+When importing Entities via JSON files, additional *Attributes* can be added during the import steps. Use the green "Create" button to create a new Attribute or select an existing Template Attribute. The Attributes from this step will be added to all Entities as they are imported.
+
+#### Step 4
+
+![Import JSON - Step 4](img/import_JSON_4.png)
+
+Finally, review all Entities before completing the import process. This screen presents a table listing the Entities being created or updated. Use the green "Finish" button to finalize the import process.
 
 ## Importing CSV Data
 
