@@ -2,11 +2,11 @@
 
 Currently, two file types are supported: JSON and CSV files.
 
-## Importing JSON Data
+## Importing JSON Files
 
 When importing JSON data, two file structures are supported: single-Entity imports, or multi-Entity imports.
 
-### Single-Entity Imports
+### Importing JSON Files - Single-Entity Imports
 
 Single-Entity imports only contain data for a single Entity, and are structured as below:
 
@@ -104,7 +104,7 @@ A default Entity JSON file is shown below:
 }
 ```
 
-### Multi-Entity Imports
+### Importing JSON Files - Multi-Entity Imports
 
 Multi-Entity imports contain data for multiple Entities, and are structured as below:
 
@@ -121,7 +121,7 @@ Multi-Entity imports contain data for multiple Entities, and are structured as b
 
 These are essentially a collection of Entity objects, contained within a list under the `"entities"` key. Metadatify then treats each Entity contained within this list as if it is a single-Entity import, meaning it applies the same logic when deciding to create or update the Entity to each given Entity.
 
-### Importing JSON Files
+### Importing JSON Files - Steps
 
 #### Step 1
 
@@ -151,7 +151,10 @@ Finally, review all Entities before completing the import process. This screen p
 
 ## Importing CSV Data
 
-CSV files can only be used to **create** Entities and cannot be used to update them. There are two requirements when importing CSV files:
+> [!NOTE]
+> CSV files can only be used to create Entities and cannot be used to update Entities.
+
+There are two requirements when importing CSV files:
 
 1. The file contains a header row.
 2. The file contains at least 1 column, with at least one non-empty non-header row.
@@ -159,3 +162,37 @@ CSV files can only be used to **create** Entities and cannot be used to update t
 Metadatify will extract the columns in the CSV file and present them to be assigned to specific Entity fields.
 
 For example, the `description` column in a CSV file could be assigned to populate the `Description` field within each Entity.
+
+### Importing CSV Data - Steps
+
+#### Step 1
+
+![Import CSV - Step 1](img/import_CSV_1.png)
+
+Click the blue "Import" button located under the "Tools" heading on the navigation bar to open the import modal. Ensure "Entities" is selected as the "File contents". Browse or drag and drop a CSV file into the field, and click "Continue".
+
+#### Step 2
+
+![Import CSV - Step 2](img/import_CSV_2.png)
+
+The list of all columns in the CSV file are displayed above the Entity fields. These columns can be mapped to Entity fields, hence why at least one column is required to populate the Entity *Name*.
+
+The *Name* and *Description* of each Entity can be mapped to columns within the CSV file. To map a column to an Entity field, click the column name from the drop-down associated with that field.
+
+Each data row in the CSV file will correspond to a new Entity. By default, the *Owner* is set to the user who is currently importing the CSV file.
+
+The *Project* drop-down menu presents a list of all Projects in the current Workspace. If a Project is selected, every Entity being imported will also be added to the selected Project.
+
+#### Step 3
+
+![Import CSV - Step 3](img/import_CSV_3.png)
+
+When importing Entities via CSV files, additional *Attributes* can be added during the import steps. Use the green "Create" button to create a new Attribute or select an existing Template Attribute.
+
+Similar to Step 2, the data field in each Value comprising the Attribute must be mapped to a column in the CSV file. The Attributes from this step will be added to all Entities as they are imported.
+
+#### Step 4
+
+![Import CSV - Step 4](img/import_CSV_4.png)
+
+Finally, review all Entities before completing the import process. This screen presents a table listing the Entities being created or updated. Use the green "Finish" button to finalize the import process.
