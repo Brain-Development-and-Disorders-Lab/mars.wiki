@@ -121,6 +121,22 @@ Multi-Entity imports contain data for multiple Entities, and are structured as b
 
 These are essentially a collection of Entity objects, contained within a list under the `"entities"` key. Metadatify then treats each Entity contained within this list as if it is a single-Entity import, meaning it applies the same logic when deciding to create or update the Entity to each given Entity.
 
+### Importing JSON Files
+
+#### Step 1
+
+Click the blue "Import" button located under the "Tools" heading on the navigation bar to open the import modal. Ensure "Entities" is selected as the "File contents". Browse or drag and drop a JSON file into the field, and click "Continue".
+
+![Import JSON - Step 1](img/import_JSON_1.png)
+
+#### Step 2
+
+The *Name* and *Description* of each Entity is fixed and specified in the JSON file itself and cannot be updated through the import process. By default, the *Owner* is set to the user who is currently importing the JSON file.
+
+The *Project* drop-down menu presents a list of all Projects in the current Workspace. If a Project is selected, every Entity being imported will also be added to the selected Project.
+
+![Import JSON - Step 2](img/import_JSON_2.png)
+
 ## Importing CSV Data
 
 CSV files can only be used to **create** Entities and cannot be used to update them. There are two requirements when importing CSV files:
