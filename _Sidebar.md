@@ -14,6 +14,6 @@
 * [QR Codes and Scanning](Scanning)
 * Data Management
   * [Importing Data](Importing-Data)
-  * Exporting Data (coming soon)
+  * [Exporting Data](Exporting-Data)
 * API Usage (coming soon)
 * Self-Hosting (coming soon)

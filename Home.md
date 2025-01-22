@@ -2,8 +2,6 @@
 
 This documentation provides an in-depth guide to Metadatify's primary features, API usage, and self-hosting options.
 
-Access the platform: [Metadatify](https://app.metadatify.com)
-
 ## Contents
 
 * [Getting Started](Getting-Started)
@@ -19,6 +17,6 @@ Access the platform: [Metadatify](https://app.metadatify.com)
 * [QR Codes and Scanning](Scanning)
 * Data Management
   * [Importing Data](Importing-Data)
-  * Exporting Data (coming soon)
+  * [Exporting Data](Exporting-Data)
 * API Usage (coming soon)
 * Self-Hosting (coming soon)
