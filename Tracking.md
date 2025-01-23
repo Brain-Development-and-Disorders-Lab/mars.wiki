@@ -8,7 +8,7 @@ Every Entity, regardless of the name, has a unique identifier. This identifier i
 
 The sidebar of Metadatify has a "Scan" button, under the "Tools" section. Clicking this button will open the scan modal:
 
-![Scan Modal](img/scan-modal.png)
+![Scan Modal](img/scan_modal.png)
 
 The scan modal listens for input from the scanner module, and it provides the option "Enter manually" for manual input of an identifier.
 
@@ -22,6 +22,6 @@ Metadatify does not have a built-in label creation feature. However, the "Export
 
 The "Share" button under the yellow "Actions" button displays a modal containing a QR code and a shareable link to the Entity:
 
-![Share Modal](img/share-modal.png)
+![Share Modal](img/share_modal.png)
 
 The QR code can be scanned with a barcode scanner to quickly access the Entity. The shareable link can be used to access the Entity from any device with a web browser.
