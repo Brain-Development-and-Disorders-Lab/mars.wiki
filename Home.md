@@ -14,7 +14,7 @@ This documentation provides an in-depth guide to Metadatify's primary features, 
   * [Creating Templates](Creating-Templates)
 * Sharing and Collaboration (coming soon)
 * [Searching Metadata](Searching)
-* [QR Codes and Scanning](Scanning)
+* [Tracking Entities](Tracking)
 * Data Management
   * [Importing Data](Importing-Data)
   * [Exporting Data](Exporting-Data)
