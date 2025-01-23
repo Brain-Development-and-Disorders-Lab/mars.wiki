@@ -3,7 +3,7 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
   * [Terminology](Terminology)
-* Workspaces (coming soon)
+* [Workspaces](Workspaces)
 * User Login and Accounts (coming soon)
 * [Creating](Creating)
   * [Creating Entities](Creating-Entities)
