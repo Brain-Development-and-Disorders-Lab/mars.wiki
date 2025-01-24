@@ -4,7 +4,7 @@
 * [Getting Started](Getting-Started)
   * [Terminology](Terminology)
 * [Workspaces](Workspaces)
-* User Login and Accounts (coming soon)
+* [User Login and Accounts](Accounts)
 * [Creating](Creating)
   * [Creating Entities](Creating-Entities)
   * [Creating Projects](Creating-Projects)
