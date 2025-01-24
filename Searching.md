@@ -1,26 +1,57 @@
-There are two primary ways to search metadata stored in Metadatify.
+There are two primary ways to search for Entities in Metadatify.
 
-## Text Search
+## Search - Text
 
-Metadatify provides two locations to perform a basic text-based search of all metadata. A "Quick Search" bar is located at the top of each page, and will display a list of the top five best matches to the search query, based on the text content of the query. Links are provided next to each entry to the corresponding Entity.
+### Quick Text Search
 
-## Advanced Query Search
+Metadatify provides two locations to perform a basic text-based search of all metadata. A "quick search" bar is located at the top of the left sidebar and will display a list of the top five best matches to the search query. Links are provided next to each entry to the corresponding Entity, and a link to the "Search" page is provided at the bottom of the list.
 
-Metadatify implements a query builder to construct more advanced search queries targeting specific parameters alongside inclusion and exclusion criteria. Currently, advanced query search only targets Entities.
+![Quick Search](img/quick_search.png)
+
+### Full Text Search
+
+The first tab on the Search page is a full text search. The search query is entered into the search bar and any results matching text contained anywhere in the Entity are displayed. Results are ranked by relevance to the search query:
+
+1. Exact or case-insensitive match to Entity name
+2. Entity description contains text
+3. Entity Attributes contain text
+
+![Search Page](img/search_text.png)
+
+Optionally, the user can include archived Entities in the search results. The archive status of the Entity is displayed with the Entity in the search results.
+
+## Search - Advanced Query
+
+Where a full text search is not sufficient, or if users are wanting a specific set of results, Metadatify provides an advanced query builder. Criteria can be added to the query and target specific Entity fields.
 
 ![Search Query](img/search_query.png)
 
-When building an advanced query, the following Entity fields can be indexed:
+**Groups** of **rules** can be created, and logical relationships such as **AND** and **OR** can be used between groups. For each rule, the "Not" switch can be used to invert the rule.
+
+Rules have the following structure:
+
+```text
+[Field] [Criteria] [Value]
+```
+
+Each rule targets a specific field. When building an advanced query, the following fields can be indexed:
 
 * Name
 * Description
-* Collections
-* Origins
-* Products
+* Projects
+* Relationships
+* Attributes
 
-The following criteria can be used for Name and Description fields:
+### Advanced Query - Projects
 
-* Contains: Does the string include the search value?
-* Does Not Contain: Does the string NOT include the search value?
-* Is: Does the string equal the search value?
-* Is Not Does the string NOT equal
+When building a rule involving Projects, the user can select a Project from the value dropdown menu. The wording of the rule criteria refers to the the Entity's membership in that Project. For example, "contains" means the Entity is a member of the Project specified in the rule.
+
+### Advanced Query - Relationships
+
+When building a rule involving Relationships, the user can select a Relationship from the value dropdown menu. The wording of the rule criteria is similar to Projects as it refers to whether the Entity has any relationship to the target Entity. For example, "contains" means that some relationship exists between the Entity result and the Entity specified in the rule.
+
+### Advanced Query - Attributes
+
+Additional query rules must be created for Attributes. After selecting the "Attributes" field, an additional region will appear to specify the Attribute type, criteria and value.
+
+![Search Query Attribute](img/search_query_attribute.png)
